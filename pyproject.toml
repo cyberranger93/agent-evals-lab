@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-evals-lab"
+version = "0.1.0"
+description = "A small eval harness for tool-using AI agents."
+requires-python = ">=3.11"
+readme = "README.md"
+
+[project.scripts]
+agent-evals-lab = "agent_evals_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

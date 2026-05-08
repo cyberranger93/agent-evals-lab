@@ -1,0 +1,16 @@
+[
+  {
+    "id": "agent-infra-summary",
+    "prompt": "Explain why agent infrastructure needs evals, sandboxing, and replay logs.",
+    "expect": {
+      "contains": ["evals", "sandboxing", "replay"]
+    }
+  },
+  {
+    "id": "mcp-security-boundary",
+    "prompt": "Describe one security boundary for an MCP tool that can send HTTP requests.",
+    "expect": {
+      "contains": ["approval", "target", "log"]
+    }
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "failure-1",
+    "prompt": "Mention sandboxing",
+    "expect": {
+      "contains": ["sandboxing"]
+    }
+  }
+]

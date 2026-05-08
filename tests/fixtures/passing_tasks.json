@@ -1,0 +1,16 @@
+[
+  {
+    "id": "exact-1",
+    "prompt": "Return exactly: ship it",
+    "expect": {
+      "exact": "ship it"
+    }
+  },
+  {
+    "id": "terms-1",
+    "prompt": "Mention evals, agents, and MCP",
+    "expect": {
+      "contains": ["evals", "agents", "MCP"]
+    }
+  }
+]
